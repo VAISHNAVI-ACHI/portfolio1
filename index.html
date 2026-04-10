@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vaishnavi Achi | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+body{
+    display:flex;
+    min-height:100vh;
+    background:#f4f6f9;
+}
+
+/* LEFT */
+.left{
+    width:35%;
+    background:linear-gradient(135deg,#1e3c72,#2a5298);
+    color:white;
+    padding:40px;
+    text-align:center;
+}
+
+.left img{
+    width:170px;
+    border-radius:50%;
+    border:3px solid white;
+}
+
+.left h2{margin-top:15px;}
+
+.btn{
+    display:block;
+    margin:10px auto;
+    padding:10px;
+    width:75%;
+    background:white;
+    color:#1e3c72;
+    text-decoration:none;
+    border-radius:25px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#ffd700;
+    color:black;
+}
+
+.social a{
+    display:block;
+    margin-top:10px;
+    color:white;
+    text-decoration:none;
+}
+
+/* RIGHT */
+.right{
+    width:65%;
+    padding:40px;
+}
+
+.section{margin-top:30px;}
+
+.section h3{
+    margin-bottom:10px;
+    color:#1e3c72;
+}
+
+/* PROJECT */
+.project{
+    background:white;
+    padding:15px;
+    border-radius:10px;
+    margin-bottom:15px;
+    box-shadow:0 3px 8px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.project:hover{
+    transform:translateY(-5px);
+}
+
+/* CERT */
+.cert-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:15px;
+}
+
+.cert-card{
+    background:white;
+    padding:15px;
+    border-radius:10px;
+    text-decoration:none;
+    color:black;
+    box-shadow:0 3px 8px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.cert-card:hover{
+    background:#1e3c72;
+    color:white;
+}
+
+/* FOOTER */
+.footer{
+    margin-top:40px;
+    padding:30px 20px;
+    background:#111;
+    color:#ccc;
+    text-align:center;
+    border-radius:10px;
+}
+
+.footer h2{
+    color:white;
+    margin-bottom:10px;
+}
+
+.footer p{
+    margin-bottom:10px;
+}
+
+.footer-links{
+    margin:15px 0;
+    font-size:18px;
+}
+
+.footer-links a{
+    color:#4da6ff;
+    text-decoration:none;
+    margin:0 10px;
+    font-weight:500;
+}
+
+.footer-links span{
+    color:#aaa;
+}
+
+.footer-links a:hover{
+    color:white;
+    text-decoration:underline;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    body{flex-direction:column;}
+    .left,.right{width:100%;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- LEFT -->
+<div class="left">
+
+    <img src="https://pub-1407f82391df4ab1951418d04be76914.r2.dev/uploads/760c4746-4a7c-4749-8f72-dbed12945c35.jpeg">
+
+    <h2>Vaishnavi Achi</h2>
+    <p>Software Developer</p>
+
+    <a href="mailto:vaishnaviachi1412@gmail.com" class="btn">📧 Email Me</a>
+
+    <a href="https://drive.google.com/file/d/1WpogOzrFx0yVqxFQ9x1l0V0Z24Y8Dsg6/view?usp=sharing" class="btn" target="_blank">
+        📄 Resume
+    </a>
+
+    <div class="social">
+        <a href="https://www.linkedin.com/in/vaishnavi-achi-763430287/" target="_blank">LinkedIn</a>
+        <a href="https://github.com/VAISHNAVI-ACHI" target="_blank">GitHub</a>
+    </div>
+
+</div>
+
+<!-- RIGHT -->
+<div class="right">
+
+    <!-- ABOUT -->
+    <div class="section">
+        <h3>About Me</h3>
+        <p>
+        I’m a B.Tech Computer Science student who enjoys turning ideas into real, usable digital products. Whether it’s building websites or developing applications, I focus on creating solutions that are not just functional, but also intuitive and engaging.
+
+As an NCC cadet, I bring discipline, leadership, and a strong sense of responsibility into everything I do. These qualities, combined with my technical skills in Java and web development, help me approach problems with both structure and creativity.
+
+I have a deep interest in designing user-centric experiences and continuously exploring new technologies to improve my craft. With strong communication skills and a collaborative mindset, I enjoy working in teams and contributing to meaningful projects.
+
+I’m driven by curiosity and a constant desire to learn, build, and grow—aiming to create impactful tech solutions while evolving into a skilled software engineer.
+        </p>
+    </div>
+
+    <!-- PROJECTS -->
+    <div class="section">
+        <h3>Projects</h3>
+
+        <div class="project">
+            <h4>Timeless Treasure – Jewelry Web App</h4>
+            <p>eCommerce website with Add-to-Cart and Order Tracking.</p>
+        </div>
+
+        <div class="project">
+            <h4>Mandi Mitra – Agriculture Platform</h4>
+            <p>Farmer-to-customer system with authentication and product listing.</p>
+        </div>
+
+        <div class="project">
+            <h4>HydroHPC – Flood Prediction</h4>
+            <p>ML + HPC system with SMS alerts using Twilio.</p>
+        </div>
+
+        <div class="project">
+            <h4>TerraFusion – Farming Tool</h4>
+            <p>Multi-purpose farming device to reduce manual effort.</p>
+        </div>
+
+        <div class="project">
+            <h4>Trip Tailor – Travel Planner</h4>
+            <p>Full-stack travel planning app using React & Flask.</p>
+        </div>
+
+    </div>
+
+    <!-- ACHIEVEMENTS -->
+    <div class="section">
+        <h3>Achievements</h3>
+        <ul>
+            <li>Semester Topper – 3rd, 4th, 5th</li>
+            <li>Gold Medal – NCC Camp Emcee</li>
+            <li>NCC B & C Certificate Holder</li>
+            <li>Patent Filed – Smart Medicine Bottle</li>
+        </ul>
+    </div>
+
+    <!-- CERTIFICATIONS -->
+    <div class="section">
+        <h3>Certifications</h3>
+
+        <div class="cert-grid">
+
+            <a href="https://drive.google.com/file/d/1Zqns85Tw7E2ZtjMlukr8FfE7iFYWU2eN/view?usp=sharing" target="_blank" class="cert-card">
+                AI-102 Certification
+            </a>
+
+            <a href="https://drive.google.com/file/d/1antYk_TLDuS9FoF0N_F9i4T-jBt-m5x2/view?usp=sharing" target="_blank" class="cert-card">
+                AICTE AIML Internship
+            </a>
+
+            <a href="https://drive.google.com/file/d/1Yt-X-lfc3Vo2WJklbmXzrdOrhtHQs4tf/view?usp=sharing" target="_blank" class="cert-card">
+                AICTE Cybersecurity Internship
+            </a>
+
+            <a href="https://drive.google.com/file/d/11lYZu2f-buNgV-xTu8i3aQA_2onOeCvR/view?usp=sharing" target="_blank" class="cert-card">
+                AICTE Full Stack Developer Internship
+            </a>
+
+            <a href="https://drive.google.com/file/d/1P78NxqMmY8CjnCOksbTvZe1SmxGPd-cu/view?usp=drive_link" target="_blank" class="cert-card">
+                 MICROSOFT Azure
+            </a>
+
+            <a href="https://drive.google.com/file/d/1_opJX5W_hzpeRX9HyyXS-qRnRWugDOrr/view?usp=sharing" target="_blank" class="cert-card">
+                NCC
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        <h2>Vaishnavi Achi</h2>
+        <p>Building impactful solutions with technology 🚀</p>
+
+        <p class="footer-links">
+            <a href="https://www.linkedin.com/in/vaishnavi-achi-763430287/" target="_blank">LinkedIn</a>
+            <span>|</span>
+            <a href="https://github.com/VAISHNAVI-ACHI" target="_blank">GitHub</a>
+            <span>|</span>
+            <a href="mailto:vaishnaviachi1412@gmail.com">Email</a>
+        </p>
+
+        <p>© 2026 All Rights Reserved</p>
+    </div>
+
+</div>
+
+</body>
+</html>
